@@ -1,0 +1,14 @@
+[
+ {
+  "duration_min": 60.0,
+  "intensity_mmh": 30.0,
+  "total_mm": 30.0,
+  "peak_Q": 42.886146545410156,
+  "peak_Q_outfall": 49.224117279052734,
+  "runoff_to_conduit_m3": 131763.09364905953,
+  "rain_m3": 397253.82282944745,
+  "flooded_ha_unlimited": 41.78,
+  "corridor_ha_unlimited": 14.66,
+  "wall_s": 41.85881304740906
+ }
+]

@@ -1,0 +1,17 @@
+[project]
+name = "ravone-cfd"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "geopandas>=1.2.0",
+    "matplotlib>=3.11.2",
+    "numba>=0.68.1",
+    "numpy>=2.4.6",
+    "owslib>=0.35.0",
+    "pyproj>=3.7.2",
+    "rasterio>=1.4.4",
+    "requests>=2.34.2",
+    "scipy>=1.17.1",
+    "shapely>=2.2.0",
+    "warp-lang>=1.19.0",
+]

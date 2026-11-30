@@ -1,0 +1,23 @@
+{
+  "intensity_mmh": 47.0,
+  "duration_min": 60.0,
+  "total_mm": 47.0,
+  "approx_return_period_yr": 49.98746583863403,
+  "capacity_profile_m3s": [
+    22.0,
+    10.0
+  ],
+  "peak_Q_portal": 22.0,
+  "peak_Q_outfall": 10.0,
+  "max_corridor_flooded_ha": 48.4425,
+  "max_flooded_ha": 77.565,
+  "volumes": {
+    "rain": 621873.6663457735,
+    "loss": 222083.87977697098,
+    "boundary": 41086.13337626835,
+    "culvert": 61895.46653038263,
+    "stored": 296812.4834716538,
+    "mass_error_m3": -4.296809502178803
+  },
+  "wall_s": 324.7985770702362
+}

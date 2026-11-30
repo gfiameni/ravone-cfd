@@ -1,0 +1,122 @@
+[
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 8.0,
+  "total_mm": 24.0,
+  "peak_Q": 10.049162864685059,
+  "peak_Q_outfall": 10.815701484680176,
+  "runoff_to_conduit_m3": 72159.95738938451,
+  "rain_m3": 317795.50403977814,
+  "flooded_ha_unlimited": 17.05,
+  "corridor_ha_unlimited": 5.12,
+  "wall_s": 73.68177199363708
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 12.0,
+  "total_mm": 36.0,
+  "peak_Q": 16.92074203491211,
+  "peak_Q_outfall": 18.478702545166016,
+  "runoff_to_conduit_m3": 148993.7728775218,
+  "rain_m3": 476693.4058644073,
+  "flooded_ha_unlimited": 26.65,
+  "corridor_ha_unlimited": 9.39,
+  "wall_s": 78.74517178535461
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 16.0,
+  "total_mm": 48.0,
+  "peak_Q": 23.804487228393555,
+  "peak_Q_outfall": 26.251317977905273,
+  "runoff_to_conduit_m3": 228959.3894213587,
+  "rain_m3": 635626.5441574897,
+  "flooded_ha_unlimited": 36.15,
+  "corridor_ha_unlimited": 13.58,
+  "wall_s": 76.7933828830719
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 20.0,
+  "total_mm": 60.0,
+  "peak_Q": 30.69676971435547,
+  "peak_Q_outfall": 34.65290832519531,
+  "runoff_to_conduit_m3": 312471.17629280686,
+  "rain_m3": 794527.7917541636,
+  "flooded_ha_unlimited": 50.23,
+  "corridor_ha_unlimited": 20.47,
+  "wall_s": 77.27819299697876
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 30.0,
+  "total_mm": 90.0,
+  "peak_Q": 47.90628433227539,
+  "peak_Q_outfall": 55.158729553222656,
+  "runoff_to_conduit_m3": 526059.3818234503,
+  "rain_m3": 1191722.412331257,
+  "flooded_ha_unlimited": 88.54,
+  "corridor_ha_unlimited": 41.1,
+  "wall_s": 80.19796395301819
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 45.0,
+  "total_mm": 135.0,
+  "peak_Q": 73.77719116210938,
+  "peak_Q_outfall": 88.75504302978516,
+  "runoff_to_conduit_m3": 860040.637423873,
+  "rain_m3": 1787627.4298443259,
+  "flooded_ha_unlimited": 133.8,
+  "corridor_ha_unlimited": 64.97,
+  "wall_s": 91.18933296203613
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 60.0,
+  "total_mm": 180.0,
+  "peak_Q": 99.71558380126953,
+  "peak_Q_outfall": 122.62510681152344,
+  "runoff_to_conduit_m3": 1206968.5679655075,
+  "rain_m3": 2383442.545524805,
+  "flooded_ha_unlimited": 168.98,
+  "corridor_ha_unlimited": 79.66,
+  "wall_s": 100.59957766532898
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 90.0,
+  "total_mm": 270.0,
+  "peak_Q": 151.82666015625,
+  "peak_Q_outfall": 191.47718811035156,
+  "runoff_to_conduit_m3": 1916117.6819132566,
+  "rain_m3": 3575136.4498440735,
+  "flooded_ha_unlimited": 219.15,
+  "corridor_ha_unlimited": 101.75,
+  "wall_s": 109.82077217102051
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 10.0,
+  "total_mm": 30.0,
+  "peak_Q": 13.477804183959961,
+  "peak_Q_outfall": 14.621540069580078,
+  "runoff_to_conduit_m3": 110075.24887385964,
+  "rain_m3": 397243.2871994339,
+  "flooded_ha_unlimited": 21.85,
+  "corridor_ha_unlimited": 7.27,
+  "wall_s": 71.74688982963562
+ },
+ {
+  "duration_min": 180.0,
+  "intensity_mmh": 14.0,
+  "total_mm": 42.0,
+  "peak_Q": 20.36433982849121,
+  "peak_Q_outfall": 22.321977615356445,
+  "runoff_to_conduit_m3": 188607.35661678016,
+  "rain_m3": 556172.4656565848,
+  "flooded_ha_unlimited": 31.33,
+  "corridor_ha_unlimited": 11.56,
+  "wall_s": 70.46324610710144
+ }
+]

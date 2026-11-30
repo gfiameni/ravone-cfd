@@ -1,0 +1,29 @@
+{
+  "variant": "OSM buildings + roads + landuse (opt-in)",
+  "osm_dir": "osm_extract",
+  "intensity_mmh": 23.7,
+  "duration_min": 180.0,
+  "total_mm": 71.1,
+  "shape": "tri",
+  "infiltration_mmh": 2.0,
+  "n_building_cells": 15910,
+  "n_road_cells": 12847,
+  "n_culvert_inlets": 624,
+  "capacity_profile_m3s": [
+    22.0,
+    10.0
+  ],
+  "peak_Q_portal": 22.0,
+  "peak_Q_outfall": 10.0,
+  "max_corridor_flooded_ha": 59.55,
+  "max_flooded_ha": 107.52,
+  "volumes": {
+    "rain": 941365.2606483148,
+    "loss": 327015.7039647228,
+    "boundary": 206312.2606947018,
+    "culvert": 107327.32185607549,
+    "stored": 300698.9745236497,
+    "mass_error_m3": 10.999609165010042
+  },
+  "wall_s": 83.39242100715637
+}

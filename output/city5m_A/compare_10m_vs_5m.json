@@ -1,0 +1,48 @@
+{
+  "dx10": {
+    "dx": 10.0,
+    "window_area_gt10cm_ha": 16.88,
+    "window_area_gt50cm_ha": 3.73,
+    "window_area_gt100cm_ha": 1.47,
+    "window_max_depth_m": 3.3593087196350098,
+    "window_p99_depth_wet_m": 2.15856671333313,
+    "max_depth_within_100m_of_portal_m": 1.119754672050476,
+    "area_gt10cm_within_100m_of_portal_ha": 0.13,
+    "max_depth_within_250m_of_portal_m": 2.262784719467163,
+    "area_gt10cm_within_250m_of_portal_ha": 0.54,
+    "max_depth_within_500m_of_portal_m": 2.262784719467163,
+    "area_gt10cm_within_500m_of_portal_ha": 0.9500000000000001
+  },
+  "dx5": {
+    "dx": 5.0,
+    "window_area_gt10cm_ha": 17.205000000000002,
+    "window_area_gt50cm_ha": 3.49,
+    "window_area_gt100cm_ha": 1.4075,
+    "window_max_depth_m": 4.031373977661133,
+    "window_p99_depth_wet_m": 2.1855480670928955,
+    "max_depth_within_100m_of_portal_m": 1.9202728271484375,
+    "area_gt10cm_within_100m_of_portal_ha": 0.10250000000000001,
+    "max_depth_within_250m_of_portal_m": 2.393371105194092,
+    "area_gt10cm_within_250m_of_portal_ha": 0.515,
+    "max_depth_within_500m_of_portal_m": 2.8289730548858643,
+    "area_gt10cm_within_500m_of_portal_ha": 0.935
+  },
+  "summary": {
+    "peak_Q_portal": [
+      16.904464721679688,
+      16.830585479736328
+    ],
+    "peak_Q_outfall": [
+      10.0,
+      10.0
+    ],
+    "max_corridor_flooded_ha": [
+      20.68,
+      22.9175
+    ],
+    "max_flooded_ha": [
+      38.11,
+      39.86
+    ]
+  }
+}

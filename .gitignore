@@ -1,0 +1,12 @@
+.venv/
+.warp_cache/
+.mplcache/
+__pycache__/
+*.pyc
+.DS_Store
+
+# downloaded open data (re-created by ravone/fetch_data.py and fetch_osm_extract.py)
+data/
+
+# large raw result arrays (re-created by the run scripts)
+*.npy

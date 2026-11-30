@@ -1,0 +1,64 @@
+{
+  "intensity_mmh": 12.0,
+  "duration_min": 180.0,
+  "total_mm": 36.0,
+  "approx_return_period_yr": 3.6972363771669197,
+  "capacity_profile_m3s": [
+    22.0,
+    10.0
+  ],
+  "caps_reach1_mid_lower": [
+    22.0,
+    18.0,
+    10.0
+  ],
+  "cap_scale": 1.0,
+  "backwater": false,
+  "dx": 10.0,
+  "infiltration_pervious": 2.0,
+  "peak_Q_portal": 16.882225036621094,
+  "peak_Q_outfall": 10.0,
+  "max_corridor_flooded_ha": 22.02,
+  "max_flooded_ha": 39.58,
+  "volumes": {
+    "rain": 476694.14582036017,
+    "loss": 223483.7309689009,
+    "boundary": 13829.54010645871,
+    "culvert": 100401.62694150954,
+    "stored": 138983.99803782825,
+    "mass_error_m3": -4.750234337232541
+  },
+  "wall_s": 105.7416181564331,
+  "surcharge": {
+    "by_segment": [
+      {
+        "first_entry": 0,
+        "n_entries": 184,
+        "cap_m3s": 22.0,
+        "surcharge_m3": 0.0
+      },
+      {
+        "first_entry": 184,
+        "n_entries": 103,
+        "cap_m3s": 18.0,
+        "surcharge_m3": 335.13251938794565
+      },
+      {
+        "first_entry": 287,
+        "n_entries": 355,
+        "cap_m3s": 10.0,
+        "surcharge_m3": 54683.25044922158
+      }
+    ],
+    "total_m3": 55018.38296860953,
+    "n_portal_entries": 21
+  },
+  "flooded_union_ha_by_zone": {
+    "portal_reach1": 2.2600000000000002,
+    "mid": 0.65,
+    "lower": 21.900000000000002,
+    "outside_corridor": 20.18,
+    "corridor_union": 24.810000000000002,
+    "total_union": 44.99
+  }
+}

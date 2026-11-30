@@ -1,0 +1,1065 @@
+{
+  "worldcover_only": {
+    "domain": {
+      "flooded_ha": 134.96,
+      "gt50cm_ha": 34.75,
+      "gt100cm_ha": 14.06,
+      "max_depth_m": 4.3368377685546875,
+      "mean_depth_flooded_m": 0.4495181143283844
+    },
+    "corridor": {
+      "flooded_ha": 72.17,
+      "gt50cm_ha": 18.2,
+      "gt100cm_ha": 6.5200000000000005,
+      "max_depth_m": 4.3368377685546875,
+      "mean_depth_flooded_m": 0.4315929412841797
+    },
+    "city_window": {
+      "flooded_ha": 69.52,
+      "gt50cm_ha": 21.54,
+      "gt100cm_ha": 8.36,
+      "max_depth_m": 4.3368377685546875,
+      "mean_depth_flooded_m": 0.49527761340141296
+    },
+    "city_window_excl_building_cells": {
+      "flooded_ha": 56.95,
+      "gt50cm_ha": 17.04,
+      "gt100cm_ha": 6.45,
+      "max_depth_m": 4.3368377685546875,
+      "mean_depth_flooded_m": 0.4866955280303955
+    },
+    "road_cells": {
+      "flooded_ha": 7.67,
+      "gt50cm_ha": 1.26,
+      "gt100cm_ha": 0.5,
+      "max_depth_m": 4.169452667236328,
+      "mean_depth_flooded_m": 0.385628342628479
+    },
+    "peak_Q_portal": 22.0,
+    "max_corridor_flooded_ha_timeseries": 62.99,
+    "max_flooded_ha_timeseries": 114.11,
+    "volumes": {
+      "rain": 941386.9270532522,
+      "loss": 262360.3345665075,
+      "boundary": 222977.67573590015,
+      "culvert": 111100.00314392045,
+      "stored": 344931.0555945198,
+      "mass_error_m3": 17.858012404292822
+    }
+  },
+  "osm_variant": {
+    "domain": {
+      "flooded_ha": 125.35000000000001,
+      "gt50cm_ha": 30.5,
+      "gt100cm_ha": 12.06,
+      "max_depth_m": 6.016170501708984,
+      "mean_depth_flooded_m": 0.44201141595840454
+    },
+    "corridor": {
+      "flooded_ha": 67.32000000000001,
+      "gt50cm_ha": 15.72,
+      "gt100cm_ha": 5.5600000000000005,
+      "max_depth_m": 6.016170501708984,
+      "mean_depth_flooded_m": 0.42856109142303467
+    },
+    "city_window": {
+      "flooded_ha": 61.76,
+      "gt50cm_ha": 17.650000000000002,
+      "gt100cm_ha": 6.57,
+      "max_depth_m": 4.313299179077148,
+      "mean_depth_flooded_m": 0.47506123781204224
+    },
+    "city_window_excl_building_cells": {
+      "flooded_ha": 61.71,
+      "gt50cm_ha": 17.650000000000002,
+      "gt100cm_ha": 6.57,
+      "max_depth_m": 4.313299179077148,
+      "mean_depth_flooded_m": 0.4752987027168274
+    },
+    "road_cells": {
+      "flooded_ha": 8.49,
+      "gt50cm_ha": 1.59,
+      "gt100cm_ha": 0.56,
+      "max_depth_m": 6.016170501708984,
+      "mean_depth_flooded_m": 0.43150392174720764
+    },
+    "peak_Q_portal": 22.0,
+    "max_corridor_flooded_ha_timeseries": 59.55,
+    "max_flooded_ha_timeseries": 107.52,
+    "volumes": {
+      "rain": 941365.2606483148,
+      "loss": 327015.7039647228,
+      "boundary": 206312.2606947018,
+      "culvert": 107327.32185607549,
+      "stored": 300698.9745236497,
+      "mass_error_m3": 10.999609165010042
+    }
+  },
+  "overlap": {
+    "iou_flooded": 0.7384132496326967,
+    "flooded_both_ha": 110.57,
+    "flooded_only_wc_ha": 24.39,
+    "flooded_only_osm_ha": 14.78,
+    "wc_flooded_ha_inside_osm_building_cells": 14.99,
+    "osm_flooded_cells_on_roads_pct": 6.773035500598325,
+    "wc_flooded_cells_on_roads_pct": 5.683165382335507,
+    "road_area_flooded_pct_osm": 15.54945054945055,
+    "road_area_flooded_pct_wc": 14.047619047619047
+  },
+  "urban_window_cells": {
+    "building_pct": 12.418148406967415,
+    "road_pct": 7.899164013769185
+  },
+  "streets": [
+    {
+      "street": "Via Tolmino",
+      "length_m": 710.0,
+      "wc_flooded_pct": 88.73239436619718,
+      "osm_flooded_pct": 97.1830985915493,
+      "wc_mean_max_depth": 0.2423461526632309,
+      "osm_mean_max_depth": 0.21692760288715363,
+      "wc_p90_depth": 0.3764175772666931,
+      "osm_p90_depth": 0.29378458857536316
+    },
+    {
+      "street": "Via Luigi Valeriani",
+      "length_m": 640.0,
+      "wc_flooded_pct": 96.875,
+      "osm_flooded_pct": 90.625,
+      "wc_mean_max_depth": 0.3108349144458771,
+      "osm_mean_max_depth": 0.33817169070243835,
+      "wc_p90_depth": 0.5988495349884033,
+      "osm_p90_depth": 0.5612349510192871
+    },
+    {
+      "street": "Via Antonio Zannoni",
+      "length_m": 580.0,
+      "wc_flooded_pct": 100.0,
+      "osm_flooded_pct": 98.27586206896551,
+      "wc_mean_max_depth": 0.339734822511673,
+      "osm_mean_max_depth": 0.354850709438324,
+      "wc_p90_depth": 0.46547654271125793,
+      "osm_p90_depth": 0.45339512825012207
+    },
+    {
+      "street": "Via Andrea Costa",
+      "length_m": 1340.0,
+      "wc_flooded_pct": 33.582089552238806,
+      "osm_flooded_pct": 41.04477611940299,
+      "wc_mean_max_depth": 0.10721644014120102,
+      "osm_mean_max_depth": 0.16604357957839966,
+      "wc_p90_depth": 0.30396145582199097,
+      "osm_p90_depth": 0.5489667654037476
+    },
+    {
+      "street": "Via Saragozza",
+      "length_m": 1480.0,
+      "wc_flooded_pct": 12.162162162162163,
+      "osm_flooded_pct": 32.432432432432435,
+      "wc_mean_max_depth": 0.04456806555390358,
+      "osm_mean_max_depth": 0.11540204286575317,
+      "wc_p90_depth": 0.12058525532484055,
+      "osm_p90_depth": 0.37290486693382263
+    },
+    {
+      "street": "Via Felice Battaglia",
+      "length_m": 510.0,
+      "wc_flooded_pct": 90.19607843137256,
+      "osm_flooded_pct": 90.19607843137256,
+      "wc_mean_max_depth": 0.7920200228691101,
+      "osm_mean_max_depth": 0.763039767742157,
+      "wc_p90_depth": 1.156867504119873,
+      "osm_p90_depth": 1.2053881883621216
+    },
+    {
+      "street": "Via del Timavo",
+      "length_m": 570.0,
+      "wc_flooded_pct": 57.89473684210527,
+      "osm_flooded_pct": 70.17543859649122,
+      "wc_mean_max_depth": 0.20966677367687225,
+      "osm_mean_max_depth": 0.19282065331935883,
+      "wc_p90_depth": 0.4028501808643341,
+      "osm_p90_depth": 0.32645565271377563
+    },
+    {
+      "street": "Via di Ravone",
+      "length_m": 1380.0,
+      "wc_flooded_pct": 23.18840579710145,
+      "osm_flooded_pct": 26.811594202898554,
+      "wc_mean_max_depth": 0.11377020180225372,
+      "osm_mean_max_depth": 0.13211692869663239,
+      "wc_p90_depth": 0.3597145676612854,
+      "osm_p90_depth": 0.4634542167186737
+    },
+    {
+      "street": "Via Pasubio",
+      "length_m": 530.0,
+      "wc_flooded_pct": 66.0377358490566,
+      "osm_flooded_pct": 64.15094339622641,
+      "wc_mean_max_depth": 0.22041113674640656,
+      "osm_mean_max_depth": 0.20052357017993927,
+      "wc_p90_depth": 0.479559063911438,
+      "osm_p90_depth": 0.4565170109272003
+    },
+    {
+      "street": "Via Valdossola",
+      "length_m": 510.0,
+      "wc_flooded_pct": 72.54901960784314,
+      "osm_flooded_pct": 66.66666666666666,
+      "wc_mean_max_depth": 0.1936437338590622,
+      "osm_mean_max_depth": 0.18692615628242493,
+      "wc_p90_depth": 0.276769757270813,
+      "osm_p90_depth": 0.31659236550331116
+    },
+    {
+      "street": "Via Carlo Francesco Dotti",
+      "length_m": 310.0,
+      "wc_flooded_pct": 96.7741935483871,
+      "osm_flooded_pct": 96.7741935483871,
+      "wc_mean_max_depth": 0.5250374674797058,
+      "osm_mean_max_depth": 0.5456336140632629,
+      "wc_p90_depth": 0.6273782849311829,
+      "osm_p90_depth": 0.6550112366676331
+    },
+    {
+      "street": "Via Vittorio Veneto",
+      "length_m": 530.0,
+      "wc_flooded_pct": 26.41509433962264,
+      "osm_flooded_pct": 52.83018867924528,
+      "wc_mean_max_depth": 0.06873886287212372,
+      "osm_mean_max_depth": 0.1071622297167778,
+      "wc_p90_depth": 0.13345855474472046,
+      "osm_p90_depth": 0.18041589856147766
+    },
+    {
+      "street": "Via delle Tofane",
+      "length_m": 330.0,
+      "wc_flooded_pct": 96.96969696969697,
+      "osm_flooded_pct": 84.84848484848484,
+      "wc_mean_max_depth": 0.24970626831054688,
+      "osm_mean_max_depth": 0.2054772526025772,
+      "wc_p90_depth": 0.37132972478866577,
+      "osm_p90_depth": 0.30125027894973755
+    },
+    {
+      "street": "Via Montefiorino",
+      "length_m": 430.0,
+      "wc_flooded_pct": 58.139534883720934,
+      "osm_flooded_pct": 60.46511627906976,
+      "wc_mean_max_depth": 0.14028380811214447,
+      "osm_mean_max_depth": 0.1497216522693634,
+      "wc_p90_depth": 0.33437347412109375,
+      "osm_p90_depth": 0.2895244061946869
+    },
+    {
+      "street": "Via Piave",
+      "length_m": 300.0,
+      "wc_flooded_pct": 86.66666666666667,
+      "osm_flooded_pct": 83.33333333333334,
+      "wc_mean_max_depth": 0.1901501566171646,
+      "osm_mean_max_depth": 0.20499345660209656,
+      "wc_p90_depth": 0.31019267439842224,
+      "osm_p90_depth": 0.32659459114074707
+    },
+    {
+      "street": "Via Carlo Zucchi",
+      "length_m": 250.0,
+      "wc_flooded_pct": 100.0,
+      "osm_flooded_pct": 100.0,
+      "wc_mean_max_depth": 0.4369186460971832,
+      "osm_mean_max_depth": 0.52632075548172,
+      "wc_p90_depth": 0.594429075717926,
+      "osm_p90_depth": 0.689980149269104
+    },
+    {
+      "street": "Via Ettore Bidone",
+      "length_m": 220.0,
+      "wc_flooded_pct": 90.9090909090909,
+      "osm_flooded_pct": 100.0,
+      "wc_mean_max_depth": 0.2634376287460327,
+      "osm_mean_max_depth": 0.25656309723854065,
+      "wc_p90_depth": 0.4406875967979431,
+      "osm_p90_depth": 0.35658353567123413
+    },
+    {
+      "street": "Via della Crocetta",
+      "length_m": 210.0,
+      "wc_flooded_pct": 100.0,
+      "osm_flooded_pct": 100.0,
+      "wc_mean_max_depth": 0.2716127932071686,
+      "osm_mean_max_depth": 0.3027706444263458,
+      "wc_p90_depth": 0.327134370803833,
+      "osm_p90_depth": 0.370730459690094
+    },
+    {
+      "street": "Via Francesco Baracca",
+      "length_m": 310.0,
+      "wc_flooded_pct": 45.16129032258064,
+      "osm_flooded_pct": 64.51612903225806,
+      "wc_mean_max_depth": 0.10924634337425232,
+      "osm_mean_max_depth": 0.16532526910305023,
+      "wc_p90_depth": 0.2285260260105133,
+      "osm_p90_depth": 0.3230230212211609
+    },
+    {
+      "street": "Via Bainsizza",
+      "length_m": 230.0,
+      "wc_flooded_pct": 56.52173913043478,
+      "osm_flooded_pct": 86.95652173913044,
+      "wc_mean_max_depth": 0.0998377799987793,
+      "osm_mean_max_depth": 0.16775456070899963,
+      "wc_p90_depth": 0.202053964138031,
+      "osm_p90_depth": 0.23297660052776337
+    },
+    {
+      "street": "Via Asiago",
+      "length_m": 420.0,
+      "wc_flooded_pct": 28.57142857142857,
+      "osm_flooded_pct": 47.61904761904761,
+      "wc_mean_max_depth": 0.0672825500369072,
+      "osm_mean_max_depth": 0.08915547281503677,
+      "wc_p90_depth": 0.14623352885246277,
+      "osm_p90_depth": 0.176794171333313
+    },
+    {
+      "street": "Via Aurelio Saffi",
+      "length_m": 1450.0,
+      "wc_flooded_pct": 17.93103448275862,
+      "osm_flooded_pct": 13.10344827586207,
+      "wc_mean_max_depth": 0.05487924814224243,
+      "osm_mean_max_depth": 0.03773793950676918,
+      "wc_p90_depth": 0.1241944208741188,
+      "osm_p90_depth": 0.11142732948064804
+    },
+    {
+      "street": "Via 21 aprile 1945",
+      "length_m": 790.0,
+      "wc_flooded_pct": 26.582278481012654,
+      "osm_flooded_pct": 24.050632911392405,
+      "wc_mean_max_depth": 0.10567737370729446,
+      "osm_mean_max_depth": 0.08487376570701599,
+      "wc_p90_depth": 0.39215171337127686,
+      "osm_p90_depth": 0.3193303644657135
+    },
+    {
+      "street": "Via Francesco Orioli",
+      "length_m": 330.0,
+      "wc_flooded_pct": 45.45454545454545,
+      "osm_flooded_pct": 54.54545454545454,
+      "wc_mean_max_depth": 0.18597298860549927,
+      "osm_mean_max_depth": 0.1947333663702011,
+      "wc_p90_depth": 0.4675116240978241,
+      "osm_p90_depth": 0.4823318123817444
+    },
+    {
+      "street": "Via del Genio",
+      "length_m": 2400.0,
+      "wc_flooded_pct": 6.25,
+      "osm_flooded_pct": 7.5,
+      "wc_mean_max_depth": 0.05341440066695213,
+      "osm_mean_max_depth": 0.05866597965359688,
+      "wc_p90_depth": 0.026931868866086006,
+      "osm_p90_depth": 0.02462698332965374
+    },
+    {
+      "street": "Via Nino Bixio Scota",
+      "length_m": 170.0,
+      "wc_flooded_pct": 100.0,
+      "osm_flooded_pct": 100.0,
+      "wc_mean_max_depth": 0.28482627868652344,
+      "osm_mean_max_depth": 0.34872812032699585,
+      "wc_p90_depth": 0.37543028593063354,
+      "osm_p90_depth": 0.4873908460140228
+    },
+    {
+      "street": "Via Fernando de Rosa",
+      "length_m": 240.0,
+      "wc_flooded_pct": 66.66666666666666,
+      "osm_flooded_pct": 66.66666666666666,
+      "wc_mean_max_depth": 0.2628454864025116,
+      "osm_mean_max_depth": 0.23271489143371582,
+      "wc_p90_depth": 0.5186773538589478,
+      "osm_p90_depth": 0.5336483716964722
+    },
+    {
+      "street": "Via Edoardo Brizio",
+      "length_m": 380.0,
+      "wc_flooded_pct": 26.31578947368421,
+      "osm_flooded_pct": 36.84210526315789,
+      "wc_mean_max_depth": 0.05659303069114685,
+      "osm_mean_max_depth": 0.07686962187290192,
+      "wc_p90_depth": 0.1840151995420456,
+      "osm_p90_depth": 0.16938933730125427
+    },
+    {
+      "street": "Via del Carso",
+      "length_m": 210.0,
+      "wc_flooded_pct": 52.38095238095239,
+      "osm_flooded_pct": 61.904761904761905,
+      "wc_mean_max_depth": 0.31440892815589905,
+      "osm_mean_max_depth": 0.2492816299200058,
+      "wc_p90_depth": 0.704631507396698,
+      "osm_p90_depth": 0.567552924156189
+    },
+    {
+      "street": "Via Filippo Turati",
+      "length_m": 680.0,
+      "wc_flooded_pct": 35.294117647058826,
+      "osm_flooded_pct": 19.11764705882353,
+      "wc_mean_max_depth": 0.08082415908575058,
+      "osm_mean_max_depth": 0.05812835320830345,
+      "wc_p90_depth": 0.15945671498775482,
+      "osm_p90_depth": 0.14607344567775726
+    },
+    {
+      "street": "Via Podgora",
+      "length_m": 530.0,
+      "wc_flooded_pct": 18.867924528301888,
+      "osm_flooded_pct": 22.641509433962266,
+      "wc_mean_max_depth": 0.06455641984939575,
+      "osm_mean_max_depth": 0.07200712710618973,
+      "wc_p90_depth": 0.11999437212944031,
+      "osm_p90_depth": 0.18543124198913574
+    },
+    {
+      "street": "Via Antonio Zoccoli",
+      "length_m": 220.0,
+      "wc_flooded_pct": 72.72727272727273,
+      "osm_flooded_pct": 54.54545454545454,
+      "wc_mean_max_depth": 0.2910153269767761,
+      "osm_mean_max_depth": 0.2327589988708496,
+      "wc_p90_depth": 0.5400387644767761,
+      "osm_p90_depth": 0.4747016727924347
+    },
+    {
+      "street": "Via Sabotino",
+      "length_m": 860.0,
+      "wc_flooded_pct": 6.976744186046512,
+      "osm_flooded_pct": 11.627906976744185,
+      "wc_mean_max_depth": 0.02843507006764412,
+      "osm_mean_max_depth": 0.027459530159831047,
+      "wc_p90_depth": 0.07042433321475983,
+      "osm_p90_depth": 0.10112611949443817
+    },
+    {
+      "street": "Via Olindo Guerrini",
+      "length_m": 200.0,
+      "wc_flooded_pct": 45.0,
+      "osm_flooded_pct": 50.0,
+      "wc_mean_max_depth": 0.0957612544298172,
+      "osm_mean_max_depth": 0.12095078080892563,
+      "wc_p90_depth": 0.18560738861560822,
+      "osm_p90_depth": 0.20992448925971985
+    },
+    {
+      "street": "Via Augusto Aglebert",
+      "length_m": 190.0,
+      "wc_flooded_pct": 31.57894736842105,
+      "osm_flooded_pct": 52.63157894736842,
+      "wc_mean_max_depth": 0.10798454284667969,
+      "osm_mean_max_depth": 0.1604376584291458,
+      "wc_p90_depth": 0.22463318705558777,
+      "osm_p90_depth": 0.300788551568985
+    },
+    {
+      "street": "Via dell'Isonzo",
+      "length_m": 170.0,
+      "wc_flooded_pct": 70.58823529411765,
+      "osm_flooded_pct": 52.94117647058824,
+      "wc_mean_max_depth": 0.3708881139755249,
+      "osm_mean_max_depth": 0.2995772063732147,
+      "wc_p90_depth": 0.919282853603363,
+      "osm_p90_depth": 0.7838564515113831
+    },
+    {
+      "street": "Via Paolo Giovanni Martini",
+      "length_m": 600.0,
+      "wc_flooded_pct": 13.333333333333334,
+      "osm_flooded_pct": 15.0,
+      "wc_mean_max_depth": 0.03398929163813591,
+      "osm_mean_max_depth": 0.030761277303099632,
+      "wc_p90_depth": 0.1338111311197281,
+      "osm_p90_depth": 0.13118310272693634
+    },
+    {
+      "street": "Via Giovanni Battista Melloni",
+      "length_m": 260.0,
+      "wc_flooded_pct": 26.923076923076923,
+      "osm_flooded_pct": 34.61538461538461,
+      "wc_mean_max_depth": 0.0725846141576767,
+      "osm_mean_max_depth": 0.07710973173379898,
+      "wc_p90_depth": 0.16285386681556702,
+      "osm_p90_depth": 0.24013948440551758
+    },
+    {
+      "street": "Via Pier Antonio Rappini",
+      "length_m": 160.0,
+      "wc_flooded_pct": 43.75,
+      "osm_flooded_pct": 56.25,
+      "wc_mean_max_depth": 0.08971329033374786,
+      "osm_mean_max_depth": 0.1387680470943451,
+      "wc_p90_depth": 0.19632375240325928,
+      "osm_p90_depth": 0.27793464064598083
+    },
+    {
+      "street": "Via Santa Croce",
+      "length_m": 180.0,
+      "wc_flooded_pct": 27.77777777777778,
+      "osm_flooded_pct": 38.88888888888889,
+      "wc_mean_max_depth": 0.06893566995859146,
+      "osm_mean_max_depth": 0.07663685828447342,
+      "wc_p90_depth": 0.19099491834640503,
+      "osm_p90_depth": 0.1863657683134079
+    },
+    {
+      "street": "Via Montello",
+      "length_m": 400.0,
+      "wc_flooded_pct": 25.0,
+      "osm_flooded_pct": 17.5,
+      "wc_mean_max_depth": 0.05985250324010849,
+      "osm_mean_max_depth": 0.053737424314022064,
+      "wc_p90_depth": 0.19278742372989655,
+      "osm_p90_depth": 0.22571000456809998
+    },
+    {
+      "street": "Via Gorizia",
+      "length_m": 560.0,
+      "wc_flooded_pct": 10.714285714285714,
+      "osm_flooded_pct": 10.714285714285714,
+      "wc_mean_max_depth": 0.052330195903778076,
+      "osm_mean_max_depth": 0.04905187711119652,
+      "wc_p90_depth": 0.10504631698131561,
+      "osm_p90_depth": 0.10149980336427689
+    },
+    {
+      "street": "Via Luigi Breventani",
+      "length_m": 200.0,
+      "wc_flooded_pct": 30.0,
+      "osm_flooded_pct": 30.0,
+      "wc_mean_max_depth": 0.08019973337650299,
+      "osm_mean_max_depth": 0.08893932402133942,
+      "wc_p90_depth": 0.1468227207660675,
+      "osm_p90_depth": 0.1644158512353897
+    },
+    {
+      "street": "Via Girolamo Giacobbi",
+      "length_m": 230.0,
+      "wc_flooded_pct": 26.08695652173913,
+      "osm_flooded_pct": 26.08695652173913,
+      "wc_mean_max_depth": 0.07256639748811722,
+      "osm_mean_max_depth": 0.05931084603071213,
+      "wc_p90_depth": 0.17189468443393707,
+      "osm_p90_depth": 0.1954062581062317
+    },
+    {
+      "street": "Via San Felice",
+      "length_m": 270.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 18.51851851851852,
+      "wc_mean_max_depth": 0.022575465962290764,
+      "osm_mean_max_depth": 0.05894969403743744,
+      "wc_p90_depth": 0.06123574823141098,
+      "osm_p90_depth": 0.2228899598121643
+    },
+    {
+      "street": "Via Monaldo Calari",
+      "length_m": 560.0,
+      "wc_flooded_pct": 5.357142857142857,
+      "osm_flooded_pct": 7.142857142857142,
+      "wc_mean_max_depth": 0.01725875213742256,
+      "osm_mean_max_depth": 0.023760568350553513,
+      "wc_p90_depth": 0.02836240455508232,
+      "osm_p90_depth": 0.09145137667655945
+    },
+    {
+      "street": "Via Luigi Busi",
+      "length_m": 190.0,
+      "wc_flooded_pct": 5.263157894736842,
+      "osm_flooded_pct": 21.052631578947366,
+      "wc_mean_max_depth": 0.020714160054922104,
+      "osm_mean_max_depth": 0.09856734424829483,
+      "wc_p90_depth": 0.06191316992044449,
+      "osm_p90_depth": 0.47057104110717773
+    },
+    {
+      "street": "Via Pier Jacopo Martello",
+      "length_m": 200.0,
+      "wc_flooded_pct": 30.0,
+      "osm_flooded_pct": 20.0,
+      "wc_mean_max_depth": 0.07369310408830643,
+      "osm_mean_max_depth": 0.052198391407728195,
+      "wc_p90_depth": 0.13757428526878357,
+      "osm_p90_depth": 0.11247165501117706
+    },
+    {
+      "street": "Via del Meloncello",
+      "length_m": 570.0,
+      "wc_flooded_pct": 3.508771929824561,
+      "osm_flooded_pct": 7.017543859649122,
+      "wc_mean_max_depth": 0.015907494351267815,
+      "osm_mean_max_depth": 0.027660110965371132,
+      "wc_p90_depth": 0.036051828414201736,
+      "osm_p90_depth": 0.051003944128751755
+    },
+    {
+      "street": "Via Pietro Busacchi",
+      "length_m": 320.0,
+      "wc_flooded_pct": 9.375,
+      "osm_flooded_pct": 9.375,
+      "wc_mean_max_depth": 0.05171183496713638,
+      "osm_mean_max_depth": 0.04833625629544258,
+      "wc_p90_depth": 0.063664510846138,
+      "osm_p90_depth": 0.08290135115385056
+    },
+    {
+      "street": "Via Cimabue",
+      "length_m": 150.0,
+      "wc_flooded_pct": 20.0,
+      "osm_flooded_pct": 20.0,
+      "wc_mean_max_depth": 0.04202757775783539,
+      "osm_mean_max_depth": 0.046127501875162125,
+      "wc_p90_depth": 0.11987315118312836,
+      "osm_p90_depth": 0.11026562005281448
+    },
+    {
+      "street": "Via di Casaglia",
+      "length_m": 2220.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.9009009009009009,
+      "wc_mean_max_depth": 0.007206742186099291,
+      "osm_mean_max_depth": 0.010198562406003475,
+      "wc_p90_depth": 0.013326592743396759,
+      "osm_p90_depth": 0.012890378013253212
+    },
+    {
+      "street": "Via Paride Pasquali",
+      "length_m": 160.0,
+      "wc_flooded_pct": 6.25,
+      "osm_flooded_pct": 12.5,
+      "wc_mean_max_depth": 0.02209399826824665,
+      "osm_mean_max_depth": 0.034937817603349686,
+      "wc_p90_depth": 0.046056244522333145,
+      "osm_p90_depth": 0.10574746876955032
+    },
+    {
+      "street": "Viale Antonio Silvani",
+      "length_m": 680.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 2.941176470588235,
+      "wc_mean_max_depth": 0.011283135041594505,
+      "osm_mean_max_depth": 0.02026894874870777,
+      "wc_p90_depth": 0.02712765708565712,
+      "osm_p90_depth": 0.04912354052066803
+    },
+    {
+      "street": "Via San Rocco",
+      "length_m": 190.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 5.263157894736842,
+      "wc_mean_max_depth": 0.006288270466029644,
+      "osm_mean_max_depth": 0.019921036437153816,
+      "wc_p90_depth": 0.009773876518011093,
+      "osm_p90_depth": 0.06977517157793045
+    },
+    {
+      "street": "Via Giuseppe Pacchioni",
+      "length_m": 280.0,
+      "wc_flooded_pct": 3.571428571428571,
+      "osm_flooded_pct": 3.571428571428571,
+      "wc_mean_max_depth": 0.03340373933315277,
+      "osm_mean_max_depth": 0.020982634276151657,
+      "wc_p90_depth": 0.0672396793961525,
+      "osm_p90_depth": 0.04756403714418411
+    },
+    {
+      "street": "Via Giacomo Antonio Perti",
+      "length_m": 280.0,
+      "wc_flooded_pct": 14.285714285714285,
+      "osm_flooded_pct": 3.571428571428571,
+      "wc_mean_max_depth": 0.04702654853463173,
+      "osm_mean_max_depth": 0.02334173396229744,
+      "wc_p90_depth": 0.10390651226043701,
+      "osm_p90_depth": 0.03887585550546646
+    },
+    {
+      "street": "Via Mario Bastia",
+      "length_m": 520.0,
+      "wc_flooded_pct": 5.769230769230769,
+      "osm_flooded_pct": 1.9230769230769231,
+      "wc_mean_max_depth": 0.01881054788827896,
+      "osm_mean_max_depth": 0.01153845526278019,
+      "wc_p90_depth": 0.052757974714040756,
+      "osm_p90_depth": 0.01578260026872158
+    },
+    {
+      "street": "Via Innocenzo Malvasia",
+      "length_m": 810.0,
+      "wc_flooded_pct": 2.4691358024691357,
+      "osm_flooded_pct": 1.2345679012345678,
+      "wc_mean_max_depth": 0.012743937782943249,
+      "osm_mean_max_depth": 0.00869917031377554,
+      "wc_p90_depth": 0.02279547043144703,
+      "osm_p90_depth": 0.01574736461043358
+    },
+    {
+      "street": "Via Bellinzona",
+      "length_m": 990.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 1.0101010101010102,
+      "wc_mean_max_depth": 0.0086529441177845,
+      "osm_mean_max_depth": 0.014368546195328236,
+      "wc_p90_depth": 0.017541805282235146,
+      "osm_p90_depth": 0.018423093482851982
+    },
+    {
+      "street": "Via Pasquale Muratori",
+      "length_m": 190.0,
+      "wc_flooded_pct": 5.263157894736842,
+      "osm_flooded_pct": 5.263157894736842,
+      "wc_mean_max_depth": 0.03577250987291336,
+      "osm_mean_max_depth": 0.025202294811606407,
+      "wc_p90_depth": 0.08925916254520416,
+      "osm_p90_depth": 0.07150449603796005
+    },
+    {
+      "street": "Via Corsica",
+      "length_m": 320.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 3.125,
+      "wc_mean_max_depth": 0.007775594480335712,
+      "osm_mean_max_depth": 0.009435255080461502,
+      "wc_p90_depth": 0.014903887175023556,
+      "osm_p90_depth": 0.011458509601652622
+    },
+    {
+      "street": "Via Valle Di Preda",
+      "length_m": 210.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 4.761904761904762,
+      "wc_mean_max_depth": 0.016880039125680923,
+      "osm_mean_max_depth": 0.029597211629152298,
+      "wc_p90_depth": 0.03715928643941879,
+      "osm_p90_depth": 0.04231209307909012
+    },
+    {
+      "street": "Via Col di Lana",
+      "length_m": 320.0,
+      "wc_flooded_pct": 9.375,
+      "osm_flooded_pct": 3.125,
+      "wc_mean_max_depth": 0.058230604976415634,
+      "osm_mean_max_depth": 0.04247310385107994,
+      "wc_p90_depth": 0.09840415418148041,
+      "osm_p90_depth": 0.06829508394002914
+    },
+    {
+      "street": "Via Emilia Ponente",
+      "length_m": 1160.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.8620689655172413,
+      "wc_mean_max_depth": 0.017704319208860397,
+      "osm_mean_max_depth": 0.019114848226308823,
+      "wc_p90_depth": 0.05199822783470154,
+      "osm_p90_depth": 0.05901053175330162
+    },
+    {
+      "street": "Via Irma Bandiera",
+      "length_m": 590.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.023741427809000015,
+      "osm_mean_max_depth": 0.016479747369885445,
+      "wc_p90_depth": 0.04321932792663574,
+      "osm_p90_depth": 0.03212209418416023
+    },
+    {
+      "street": "Viale Carlo Pepoli",
+      "length_m": 390.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.007561460603028536,
+      "osm_mean_max_depth": 0.004773002117872238,
+      "wc_p90_depth": 0.013180322013795376,
+      "osm_p90_depth": 0.009070226922631264
+    },
+    {
+      "street": "Viale Giovanni Vicini",
+      "length_m": 1050.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.012484691105782986,
+      "osm_mean_max_depth": 0.008873851969838142,
+      "wc_p90_depth": 0.022874509915709496,
+      "osm_p90_depth": 0.016744595021009445
+    },
+    {
+      "street": "Via Livio Zambeccari",
+      "length_m": 230.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.04340086504817009,
+      "osm_mean_max_depth": 0.022506602108478546,
+      "wc_p90_depth": 0.0709690973162651,
+      "osm_p90_depth": 0.04132945463061333
+    },
+    {
+      "street": "Via Rodolfo Audinot",
+      "length_m": 520.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.01043242309242487,
+      "osm_mean_max_depth": 0.009484056383371353,
+      "wc_p90_depth": 0.023327119648456573,
+      "osm_p90_depth": 0.022112205624580383
+    },
+    {
+      "street": "Via Alessandro Guidotti",
+      "length_m": 550.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.02228695899248123,
+      "osm_mean_max_depth": 0.0200808048248291,
+      "wc_p90_depth": 0.039792872965335846,
+      "osm_p90_depth": 0.05283652991056442
+    },
+    {
+      "street": "Via Felice Cavallotti",
+      "length_m": 150.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.009036978706717491,
+      "osm_mean_max_depth": 0.006318033207207918,
+      "wc_p90_depth": 0.014183273538947105,
+      "osm_p90_depth": 0.00999272521585226
+    },
+    {
+      "street": "Via Giuseppe Galletti",
+      "length_m": 200.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.01419107336550951,
+      "osm_mean_max_depth": 0.009030470624566078,
+      "wc_p90_depth": 0.03256206959486008,
+      "osm_p90_depth": 0.0230233296751976
+    },
+    {
+      "street": "Largo Bartolo Nigrisoli",
+      "length_m": 200.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.010701852850615978,
+      "osm_mean_max_depth": 0.009029838256537914,
+      "wc_p90_depth": 0.020158709958195686,
+      "osm_p90_depth": 0.017303278669714928
+    },
+    {
+      "street": "Via Pier De' Crescenzi",
+      "length_m": 380.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.0072570606134831905,
+      "osm_mean_max_depth": 0.006309971679002047,
+      "wc_p90_depth": 0.016210975125432014,
+      "osm_p90_depth": 0.01286656130105257
+    },
+    {
+      "street": "Via dello Scalo",
+      "length_m": 550.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.009634955786168575,
+      "osm_mean_max_depth": 0.009848305955529213,
+      "wc_p90_depth": 0.02305782586336136,
+      "osm_p90_depth": 0.026510436087846756
+    },
+    {
+      "street": "Via della Ghisiliera",
+      "length_m": 360.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.013822127133607864,
+      "osm_mean_max_depth": 0.007527487352490425,
+      "wc_p90_depth": 0.03728051483631134,
+      "osm_p90_depth": 0.021048560738563538
+    },
+    {
+      "street": "Via del Chi\u00f9",
+      "length_m": 180.0,
+      "wc_flooded_pct": 16.666666666666664,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.04763307049870491,
+      "osm_mean_max_depth": 0.007803925313055515,
+      "wc_p90_depth": 0.22893106937408447,
+      "osm_p90_depth": 0.011198331601917744
+    },
+    {
+      "street": "Via Montenero",
+      "length_m": 330.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.006695372983813286,
+      "osm_mean_max_depth": 0.015955284237861633,
+      "wc_p90_depth": 0.00896322913467884,
+      "osm_p90_depth": 0.04589766636490822
+    },
+    {
+      "street": "Via della Grada",
+      "length_m": 420.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.004708593245595694,
+      "osm_mean_max_depth": 0.009146047756075859,
+      "wc_p90_depth": 0.008074766024947166,
+      "osm_p90_depth": 0.016409989446401596
+    },
+    {
+      "street": "Piazza di Porta San Felice",
+      "length_m": 270.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.013406074605882168,
+      "osm_mean_max_depth": 0.01291272696107626,
+      "wc_p90_depth": 0.025985727086663246,
+      "osm_p90_depth": 0.022643916308879852
+    },
+    {
+      "street": "Piazza della Resistenza",
+      "length_m": 150.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.00782865658402443,
+      "osm_mean_max_depth": 0.030924974009394646,
+      "wc_p90_depth": 0.014482932165265083,
+      "osm_p90_depth": 0.08791536092758179
+    },
+    {
+      "street": "Via Odone Belluzzi",
+      "length_m": 240.0,
+      "wc_flooded_pct": 4.166666666666666,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.01517561450600624,
+      "osm_mean_max_depth": 0.010923546738922596,
+      "wc_p90_depth": 0.012700935825705528,
+      "osm_p90_depth": 0.010947877541184425
+    },
+    {
+      "street": "Via Eugenio Curiel",
+      "length_m": 380.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.008271967992186546,
+      "osm_mean_max_depth": 0.008044836111366749,
+      "wc_p90_depth": 0.02083156444132328,
+      "osm_p90_depth": 0.013341985642910004
+    },
+    {
+      "street": "Via Gino Onofri",
+      "length_m": 260.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.012467280961573124,
+      "osm_mean_max_depth": 0.01243528537452221,
+      "wc_p90_depth": 0.046464212238788605,
+      "osm_p90_depth": 0.054352667182683945
+    },
+    {
+      "street": "Via Francesco Albergati",
+      "length_m": 150.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.016301902011036873,
+      "osm_mean_max_depth": 0.022972097620368004,
+      "wc_p90_depth": 0.0388539619743824,
+      "osm_p90_depth": 0.0614892952144146
+    },
+    {
+      "street": "Via di Gaibola",
+      "length_m": 170.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.002305770991370082,
+      "osm_mean_max_depth": 0.0019005854846909642,
+      "wc_p90_depth": 0.004097084980458021,
+      "osm_p90_depth": 0.003491635201498866
+    },
+    {
+      "street": "Via Pietro De Coubertin",
+      "length_m": 170.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.03567688912153244,
+      "osm_mean_max_depth": 0.02806166745722294,
+      "wc_p90_depth": 0.08097817003726959,
+      "osm_p90_depth": 0.05824977159500122
+    },
+    {
+      "street": "Via Francesco Roncati",
+      "length_m": 460.0,
+      "wc_flooded_pct": 2.1739130434782608,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.023200618103146553,
+      "osm_mean_max_depth": 0.00835263729095459,
+      "wc_p90_depth": 0.0743771642446518,
+      "osm_p90_depth": 0.01958249881863594
+    },
+    {
+      "street": "Via Camillo Casarini",
+      "length_m": 250.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.016954606398940086,
+      "osm_mean_max_depth": 0.009880619123578072,
+      "wc_p90_depth": 0.034107938408851624,
+      "osm_p90_depth": 0.020524360239505768
+    },
+    {
+      "street": "Via Luigi Tanari",
+      "length_m": 150.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.007774598430842161,
+      "osm_mean_max_depth": 0.006254359148442745,
+      "wc_p90_depth": 0.017934730276465416,
+      "osm_p90_depth": 0.01274318341165781
+    },
+    {
+      "street": "Via Fonti di Casaglia",
+      "length_m": 370.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.0079836780205369,
+      "osm_mean_max_depth": 0.011052546091377735,
+      "wc_p90_depth": 0.015188628807663918,
+      "osm_p90_depth": 0.023332037031650543
+    },
+    {
+      "street": "Via Francesco Orsoni",
+      "length_m": 660.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.007500830106437206,
+      "osm_mean_max_depth": 0.006206879857927561,
+      "wc_p90_depth": 0.015184832736849785,
+      "osm_p90_depth": 0.009648601524531841
+    },
+    {
+      "street": "Via San Pio Quinto",
+      "length_m": 200.0,
+      "wc_flooded_pct": 5.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.04152949899435043,
+      "osm_mean_max_depth": 0.029800554737448692,
+      "wc_p90_depth": 0.07198040187358856,
+      "osm_p90_depth": 0.0424126461148262
+    },
+    {
+      "street": "Via Giovanni Spataro",
+      "length_m": 220.0,
+      "wc_flooded_pct": 0.0,
+      "osm_flooded_pct": 0.0,
+      "wc_mean_max_depth": 0.029986463487148285,
+      "osm_mean_max_depth": 0.017102526500821114,
+      "wc_p90_depth": 0.0601460263133049,
+      "osm_p90_depth": 0.028920963406562805
+    }
+  ]
+}
